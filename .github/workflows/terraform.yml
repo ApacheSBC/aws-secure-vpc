@@ -30,7 +30,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Verify Terraform formatting
-        run: terraform fmt -check -recursive
+        run: terraform fmt -check -diff -recursive
 
       - name: Initialise (no backend or cloud credentials)
         run: terraform init -backend=false -input=false
