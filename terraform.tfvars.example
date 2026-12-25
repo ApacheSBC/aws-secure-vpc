@@ -1,0 +1,5 @@
+# EXAMPLE ONLY: documentation IP is not a real trusted SSH source.
+# The portfolio CI uses mock inputs, not this file, and never deploys.
+project_name     = "secure-vpc-demo"
+allowed_ssh_cidr = "203.0.113.10/32"
+key_name         = "example-existing-key"
